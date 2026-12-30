@@ -1,5 +1,7 @@
 # Claude Incognito Mode
 
+https://github.com/user-attachments/assets/9091ca68-319c-4160-87b7-a2e9131b1a59
+
 This demo is made with [Flutter][flutter].
 
 This project was inspired by the incognito mode switch in the [Claude App][claude-app].
